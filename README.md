@@ -42,4 +42,3 @@ Aspiring UI/UX Designer
 ---
 View Code
 If you’re viewing this from the live site, you can access the repository here:
-https://github.com/yourusername/portfolio-site
