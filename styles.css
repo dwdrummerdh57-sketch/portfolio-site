@@ -246,6 +246,45 @@ a {
   box-shadow: 0 4px 12px rgba(25, 44, 88, 0.04);
 }
 
+.featured-client-project {
+  position: relative;
+
+  border: 2px solid rgba(201, 166, 70, 0.75);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(201, 166, 70, 0.08),
+      transparent 45%
+    ),
+    var(--bg-soft);
+
+  box-shadow:
+    0 14px 35px rgba(25, 44, 88, 0.12),
+    0 0 0 1px rgba(201, 166, 70, 0.08);
+}
+
+.featured-badge {
+  position: absolute;
+  top: -14px;
+  right: 24px;
+  z-index: 2;
+
+  padding: 0.45rem 0.85rem;
+
+  border-radius: 999px;
+
+  background-color: var(--navy-deep);
+  color: var(--text-on-dark);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  box-shadow: 0 4px 12px rgba(24, 25, 31, 0.15);
+}
+
 .project-image-wrap {
   width: 100%;
   height: 300px;
@@ -262,14 +301,18 @@ a {
 }
 
 .project-card:nth-child(1) .project-image-wrap img {
-  object-position: top left;
+  object-position: top center;
 }
 
 .project-card:nth-child(2) .project-image-wrap img {
-  object-position: center 45%;
+  object-position: top left;
 }
 
 .project-card:nth-child(3) .project-image-wrap img {
+  object-position: center 45%;
+}
+
+.project-card:nth-child(4) .project-image-wrap img {
   object-position: center 45%;
 }
 
