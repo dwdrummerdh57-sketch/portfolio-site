@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Dalton Horner | Front-End Portfolio</title>
+  <title>Dalton Horner | Web Designer & Front-End Developer</title>
 
   <meta
     name="description"
-    content="Front-end portfolio showcasing responsive layouts, UI components, and website redesign projects built with HTML and CSS."
+    content="Portfolio of Dalton Horner, a Houston-area web designer and front-end developer creating purposeful websites, visual identities, and responsive digital experiences."
   />
 
   <link rel="stylesheet" href="styles.css" />
@@ -28,9 +28,10 @@
 
       <nav class="site-nav" aria-label="Primary navigation">
         <ul class="nav-list">
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Capabilities</a></li>
+          <li><a href="#projects">Work</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
+          <li><a href="#horner-digital">Horner Digital</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -38,38 +39,94 @@
   </header>
 
   <main id="top">
-    <section class="hero">
+    <!-- Introduction -->
+    <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-container">
         <div class="hero-text">
-          <p class="eyebrow">Front-End Developer | UI/UX Focsued</p>
-          <h1>Integrating design into funtional web expierences.</h1>
+          <p class="eyebrow">Web Designer & Front-End Developer</p>
+          <h1 id="hero-title">Designing clear, connected digital experiences.</h1>
           <p class="hero-description">
-I translate UI/UX ideas into clean, maintainable code using HTML, CSS, and modern design principles. 
-Currently expanding into JavaScript and React to build more interactive, production-ready applications.
+            I’m Dalton Horner, a Houston-area designer and front-end developer.
+            I combine visual design, user-focused thinking, and development to
+            help organizations communicate clearly and connect with their audiences.
           </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary-btn">View My Work</a>
+            <a href="#contact" class="btn secondary-btn">Connect With Me</a>
+          </div>
         </div>
 
         <div class="hero-card" aria-label="Portfolio introduction card">
           <p class="hero-card-label">Current Focus</p>
-          <h2>HTML, CSS, Responsive Design</h2>
+          <h2>Design, Development & Business Thinking</h2>
 
           <ul class="hero-points">
-            <li>Building responsive layouts with Flexbox and Grid</li>
-            <li>Developing interactive features with JavaScript (in progress)</li>
-            <li>Designing user interfaces with strong visual hierarchy and usability focus</li>
+            <li>Building responsive websites with modern front-end tools</li>
+            <li>Designing interfaces with clear hierarchy and purposeful interactions</li>
+            <li>Connecting creative decisions to real customer and business needs</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section class="featured-projects" id="projects">
+    <!-- Employer- and client-relevant capabilities -->
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Capabilities</p>
+          <h2 id="skills-title">Where Design Meets Development</h2>
+          <p>
+            I bring together creative execution, front-end foundations, and
+            business experience to build digital work with a clear purpose.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Web & UI Design</h3>
+            <p>
+              Responsive layouts, visual hierarchy, typography, wireframing,
+              usability, and conversion-focused interface decisions.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Front-End Development</h3>
+            <p>
+              HTML, CSS, JavaScript, React, Next.js, TypeScript, Git, GitHub,
+              Flexbox, Grid, and responsive implementation.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Brand & Visual Communication</h3>
+            <p>
+              Logo systems, color and typography direction, marketing assets,
+              and consistent brand presentation across digital touchpoints.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <h3>Client & Business Perspective</h3>
+            <p>
+              Discovery, customer communication, sales experience, project
+              ownership, and translating business needs into practical solutions.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected portfolio work -->
+    <section class="featured-projects" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-heading">
           <p class="section-eyebrow">Selected Work</p>
-          <h2>Featured Projects</h2>
+          <h2 id="projects-title">Featured Projects</h2>
           <p>
-            A focused collection of projects showing my progress in layout,
-styling, responsive design, and UX-focused decision-making.
+            Selected client and independent work demonstrating visual design,
+            responsive development, and UX-focused problem-solving.
           </p>
         </div>
 
@@ -182,162 +239,156 @@ styling, responsive design, and UX-focused decision-making.
               </div>
 
               <div class="project-links">
-                <a href="https://github.com/dwdrummerdh57-sketch/website-redesign" class="text-link">GitHub</a>
+                <a
+                  href="https://github.com/dwdrummerdh57-sketch/website-redesign"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="text-link"
+                >
+                  GitHub
+                </a>
               </div>
             </div>
           </article>
 
-          <article class="project-card">
-            <div class="project-image-wrap">
-              <img
-                src="images/product-card.png"
-                alt="Preview of Made by MaK product card project"
-              />
-            </div>
-
-            <div class="project-content">
-              <p class="project-type">Product Card UI</p>
-              <h3>Product Preview Card</h3>
-
-              <p>
-                A focused product card interface built around a handcrafted brand,
-                using soft visual styling, balanced typography, and clear product
-                presentation.
-              </p>
-
-              <ul class="project-details">
-                <li><strong>Role:</strong> Front-end layout, card composition, visual styling</li>
-                <li><strong>Tools:</strong> HTML, CSS, Flexbox, GitHub</li>
-                <li><strong>UX Focus:</strong> Made the item, price, and action easy to scan in a compact layout.</li>
-              </ul>
-
-              <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>UI Component</span>
-                <span>Product Design</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://github.com/dwdrummerdh57-sketch/product-preview-card" class="text-link">GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-image-wrap">
-              <img
-                src="images/profile-card.png"
-                alt="Preview of profile card component project"
-              />
-            </div>
-
-            <div class="project-content">
-              <p class="project-type">UI Component</p>
-              <h3>Profile Card Component</h3>
-
-              <p>
-                A minimal profile card component designed to practice spacing,
-                alignment, hierarchy, and reusable interface styling.
-              </p>
-
-              <ul class="project-details">
-                <li><strong>Role:</strong> Front-end structure, layout styling, responsive refinement</li>
-                <li><strong>Tools:</strong> HTML, CSS, Flexbox, GitHub</li>
-                <li><strong>UX Focus:</strong> Organized profile information into a clean, readable, reusable card layout.</li>
-              </ul>
-
-              <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>Responsive Design</span>
-                <span>UI Styling</span>
-              </div>
-
-              <div class="project-links">
-                <a href="https://github.com/dwdrummerdh57-sketch/profile-card-component" class="text-link">GitHub</a>
-              </div>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
-    <section class="skills" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <p class="section-eyebrow">Core Skills</p>
-          <h2>Tools and Strengths</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-box">
-            <h3>Front-End Foundations</h3>
-            <p>HTML5, CSS3, responsive layout, Flexbox, Grid, semantic structure</p>
-          </div>
-
-          <div class="skill-box">
-            <h3>Design Focus</h3>
-            <p>Typography, visual hierarchy, color design, page structure</p>
-          </div>
-
-          <div class="skill-box">
-            <h3>Workflow</h3>
-            <p>VS Code, Git, GitHub, DevTools, Adobe Tools / Creative Cloud</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="about">
+    <!-- Professional background -->
+    <section class="about" id="about" aria-labelledby="about-title">
       <div class="container about-container">
         <div class="about-text">
           <p class="section-eyebrow">About Me</p>
-          <h2>Designing with Purpose</h2>
+          <h2 id="about-title">Designing with Purpose</h2>
 
           <p>
-            My current strength is developing strong HTML and CSS skills through
-            portfolio projects that emphasize responsive layout, typography,
-            spacing, and cleaner UI decisions.
+            I’m a multidisciplinary designer with an Associate of Arts focused
+            on graphic design and a growing specialization in front-end
+            development. My background combines visual communication, customer
+            relationships, sales, and hands-on website creation.
           </p>
 
           <p>
-            I am Responsive Web Design certified, a design-focused Associate of
-            Arts graduate, and continuing my studies in UI/UX. I focus on visual
-            hierarchy, responsive structure, and thoughtful redesign strategies.
+            I’m building Horner Digital while pursuing opportunities to
+            contribute to a collaborative design, marketing, or development
+            team. Whether working independently or alongside others, I focus on
+            creating useful experiences that help people and organizations connect.
           </p>
         </div>
 
         <aside class="about-panel">
-          <h3>Visual Architect Goals</h3>
+          <h3>How I Work</h3>
 
           <ul>
-            <li>UI and layout refinement</li>
-            <li>Portfolio-quality design work</li>
-            <li>Responsive front-end development</li>
-            <li>Future UX and creative technology growth</li>
+            <li>Understand the audience and the business need</li>
+            <li>Build a clear visual and content direction</li>
+            <li>Design and develop responsive experiences</li>
+            <li>Test, refine, and learn from the result</li>
           </ul>
         </aside>
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <!-- Independent creative practice -->
+    <section class="horner-digital" id="horner-digital" aria-labelledby="horner-digital-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-eyebrow">Independent Practice</p>
+          <h2 id="horner-digital-title">Building Horner Digital</h2>
+          <p>
+            Horner Digital is my independent creative practice focused on helping
+            small businesses establish a stronger digital foundation. It gives me
+            the opportunity to manage projects from discovery and visual direction
+            through design, development, and delivery.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <p class="pillar-number" aria-hidden="true">01</p>
+            <h3>Creativity</h3>
+            <p>Building the visual and strategic foundation for each project.</p>
+          </article>
+
+          <article class="pillar-card">
+            <p class="pillar-number" aria-hidden="true">02</p>
+            <h3>Connection</h3>
+            <p>Bridging the gap between small businesses and the people they serve.</p>
+          </article>
+
+          <article class="pillar-card">
+            <p class="pillar-number" aria-hidden="true">03</p>
+            <h3>Exploration</h3>
+            <p>Discovering the ideas and solutions that best fit each business.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shared contact area with distinct paths for employers and clients -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="container contact-container">
         <p class="section-eyebrow">Contact</p>
-        <h2>Connect With My Work</h2>
+        <h2 id="contact-title">Let’s Build Something Meaningful</h2>
 
         <p>
-          I am continuing to build responsive front-end projects focused on
-          layout, visual hierarchy, and user-friendly design. Connect,
-          collaborate, or share feedback.
+          I’m open to professional opportunities, creative collaborations, and
+          projects with businesses looking to strengthen their digital presence.
         </p>
 
-        <div class="contact-actions">
-          <a href="https://github.com/dwdrummerdh57-sketch" class="btn primary-btn">View GitHub</a>
-          <a href="mailto:dalton_horner@outlook.com?subject=Portfolio%20Inquiry" class="btn secondary-btn">Email Me</a>
+        <div class="contact-paths">
+          <article class="contact-card">
+            <p class="contact-label">For Employers & Teams</p>
+            <h3>Explore My Professional Work</h3>
+            <p>
+              Review my code and contact me about design, marketing, or
+              front-end opportunities.
+            </p>
+            <div class="contact-actions">
+              <a
+                href="https://github.com/dwdrummerdh57-sketch"
+                target="_blank"
+                rel="noreferrer"
+                class="btn primary-btn"
+              >
+                View GitHub
+              </a>
+              <a
+                href="mailto:dalton_horner@outlook.com?subject=Professional%20Opportunity"
+                class="btn secondary-btn"
+              >
+                Discuss an Opportunity
+              </a>
+            </div>
+          </article>
+
+          <article class="contact-card">
+            <p class="contact-label">For Businesses & Collaborators</p>
+            <h3>Start a Creative Project</h3>
+            <p>
+              Tell me about your business, current challenge, and what you would
+              like your website or brand to accomplish.
+            </p>
+            <div class="contact-actions">
+              <a
+                href="mailto:dalton_horner@outlook.com?subject=Horner%20Digital%20Project%20Inquiry"
+                class="btn primary-btn"
+              >
+                Discuss a Project
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 Dalton Horner. Designed and developed with purpose.</p>
+      <a href="#top" class="text-link">Back to top</a>
+    </div>
+  </footer>
 </body>
 </html>
+
